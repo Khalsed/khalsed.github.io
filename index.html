@@ -121,6 +121,20 @@
             box-shadow: 0 6px 16px rgba(26, 38, 66, 0.2);
         }
 
+        .access-link.disabled {
+            background: #999;
+            border-color: #999;
+            box-shadow: none;
+            cursor: not-allowed;
+        }
+
+        .access-link.disabled:hover {
+            background: #999;
+            border-color: #999;
+            transform: none;
+            box-shadow: none;
+        }
+
         .access-link.navy {
             background: var(--areas-navy);
             border-color: var(--areas-navy);
@@ -230,7 +244,7 @@
         <div class="site-section">
             <h2 class="site-title">🌿 Center Parcs</h2>
             <div class="access-links">
-                <a href="https://etemptation-centerparcs.areas.net/webquartz/" class="access-link">💻 Accès ordinateur</a>
+                <span class="access-link disabled" aria-disabled="true">💻 Accès ordinateur indisponible</span>
                 <a href="https://etemptation-centerparcs.areas.net/webquartz/mtemptation" class="access-link navy">📱 Accès mobile</a>
             </div>
         </div>
@@ -238,7 +252,7 @@
         <div class="site-section">
             <h2 class="site-title">✈️ Aéroports & Gares</h2>
             <div class="access-links">
-                <a href="https://etemptation-aero-gares.areas.net/webquartz" class="access-link">💻 Accès ordinateur</a>
+                <span class="access-link disabled" aria-disabled="true">💻 Accès ordinateur indisponible</span>
                 <a href="https://etemptation-aero-gares.areas.net/webquartz/mtemptation" class="access-link navy">📱 Accès mobile</a>
             </div>
         </div>
@@ -246,7 +260,7 @@
         <div class="site-section">
             <h2 class="site-title">🚗 Autoroutes</h2>
             <div class="access-links">
-                <a href="https://etemptation-auto-concession.areas.net/webquartz" class="access-link">💻 Accès ordinateur</a>
+                <span class="access-link disabled" aria-disabled="true">💻 Accès ordinateur indisponible</span>
                 <a href="https://etemptation-auto-concession.areas.net/webquartz/mtemptation" class="access-link navy">📱 Accès mobile</a>
             </div>
         </div>
